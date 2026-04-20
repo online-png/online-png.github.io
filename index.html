@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Súper Menú 4/20 - Papos Guate</title>
+    <style>
+        /* FONDO ANIMADO PSICODÉLICO 4/20 */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(-45deg, #0d3b0d, #5c9400, #940000, #b38f00);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            color: white;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        /* ESTILOS DEL NUEVO LOGO EN CÓDIGO */
+        .logo-html {
+            width: 220px;
+            height: 220px;
+            margin: 0 auto 15px auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .logo-html:hover {
+            transform: scale(1.05) rotate(5deg);
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+            text-shadow: 4px 4px 0px #000;
+        }
+
+        .promo-badge {
+            background: #ffcc00;
+            color: #000;
+            padding: 5px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+            transform: rotate(-2deg);
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+
+        /* DISEÑO DE MENÚ / REJILLA */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .item-menu {
+            background: rgba(0, 0, 0, 0.75);
+            border-left: 6px solid #5c9400;
+            padding: 15px;
+            border-radius: 12px;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .item-menu:hover {
+            transform: translateY(-5px);
+            background: rgba(0, 0, 0, 0.9);
+            border-left-color: #ffcc00;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+        }
+
+        .item-menu h3 {
+            margin: 0 0 5px 0;
+            color: #ffcc00;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+        }
+
+        .item-menu .codigo {
+            font-family: monospace;
+            color: #aaa;
+            font-size: 0.8rem;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .item-menu .precio-original {
+            color: #ff4444;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .item-menu .oferta-tag {
+            font-size: 1.1rem;
+            font-weight: 900;
+            color: #44ff44;
+            margin-top: 8px;
+            background: rgba(255,255,255,0.1);
+            padding: 5px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            
+            <svg class="logo-html" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="rasta" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="30%" stop-color="#cc0000" />
+                        <stop offset="50%" stop-color="#ffcc00" />
+                        <stop offset="70%" stop-color="#008000" />
+                    </linearGradient>
+                    <filter id="shadow">
+                        <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#000" flood-opacity="0.8"/>
+                    </filter>
+                </defs>
+                
+                <circle cx="100" cy="100" r="92" fill="#111" stroke="url(#rasta)" stroke-width="12" filter="url(#shadow)"/>
+                
+                <text x="100" y="55" font-size="35" text-anchor="middle" dominant-baseline="middle">👑</text>
+                <text x="100" y="105" font-size="65" text-anchor="middle" dominant-baseline="middle">🦁</text>
+                
+                <text x="100" y="155" font-family="'Arial Black', sans-serif" font-size="24" fill="white" text-anchor="middle" font-weight="900" letter-spacing="1">PAPOS</text>
+                <text x="100" y="175" font-family="'Arial Black', sans-serif" font-size="14" fill="#ffcc00" text-anchor="middle" font-weight="900" letter-spacing="2">GUATE</text>
+            </svg>
+
+            <h1>SÚPER OFERTAS 4/20</h1>
+            <div class="promo-badge">¡MENÚ COMPLETO!</div>
+        </header>
+
+        <div class="menu-grid">
+            
+            <div class="item-menu"><div><span class="codigo">Cod: 2058</span><h3>Grinder Bronce 4PCS 63mm</h3></div><div><span class="precio-original">Precio: Q140</span><div class="oferta-tag">¡PROMO 2X1!</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 3040</span><h3>Grinder Plástico Mega Jumbo</h3></div><div><span class="precio-original">Precio: Q25</span><div class="oferta-tag">¡PROMO 2X1!</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 0041</span><h3>Grinder Plástico 91MM</h3></div><div><span class="precio-original">Precio: Q25</span><div class="oferta-tag">¡PROMO 2X2!</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 6044</span><h3>Grinder Lady Aluminio</h3></div><div><span class="precio-original">Precio: Q125</span><div class="oferta-tag">¡PROMO 2X1!</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 306115203086</span><h3>Grinder Flower Tower Jeni Cookies</h3></div><div><span class="precio-original">Precio: Q80</span><div class="oferta-tag">PAGA 1 LLEVA 2</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: GR-502</span><h3>Grinder Kiss 50MM 4PCS</h3></div><div><span class="precio-original">Precio: Q55</span><div class="oferta-tag">Q50 + 2 BLUNTS GORILLA</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: GR-503</span><h3>Grinder Hongos 50MM 4PCS</h3></div><div><span class="precio-original">Precio: Q55</span><div class="oferta-tag">Q50 + 2 BLUNTS GORILLA</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: GR-505</span><h3>Grinder Animals 50MM 4PCS</h3></div><div><span class="precio-original">Precio: Q55</span><div class="oferta-tag">Q50 + 2 BLUNTS GORILLA</div></div></div>
+
+            <div class="item-menu"><div><span class="codigo">Cod: S/C</span><h3>King Palm Gen 4X</h3></div><div><span class="precio-original">Precio: Q50</span><div class="oferta-tag">PAGA 1 LLEVA 2</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 84157072</span><h3>Smoking Blue King Size</h3></div><div><span class="precio-original">Precio: Q10</span><div class="oferta-tag">PAGA 2 LLEVA 3</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 84195586</span><h3>Smoking Green Personal</h3></div><div><span class="precio-original">Precio: Q7</span><div class="oferta-tag">3 POR Q.10</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 84195937</span><h3>Smoking Deluxe King Size</h3></div><div><span class="precio-original">Precio: Q10</span><div class="oferta-tag">PAGA 2 LLEVA 3</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 51497315580</span><h3>Blazy Susan Cono 12 Pack Lila/Rosa</h3></div><div><span class="precio-original">Precio: Q30</span><div class="oferta-tag">PAGA 2 LLEVA 3</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 716165177777</span><h3>Elements Blue KS</h3></div><div><span class="precio-original">Precio: Q18</span><div class="oferta-tag">PAGA 1 LLEVA 2</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 716165301523</span><h3>Elements Green KS</h3></div><div><span class="precio-original">Precio: Q18</span><div class="oferta-tag">2 POR Q.20</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 716165303152</span><h3>Raw Garden Tips</h3></div><div><span class="precio-original">Precio: Q60</span><div class="oferta-tag">OFERTA Q40</div></div></div>
+            
+            <div class="item-menu"><div><span class="codigo">Cod: 862606008817</span><h3>Alien Puff Brown XL 3 IN ONE</h3></div><div><span class="precio-original">Precio: Q15</span><div class="oferta-tag">OFERTA Q 10</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 862606126719</span><h3>Alien Puff 4EN1 Brown 1 1/4</h3></div><div><span class="precio-original">Precio: Q45</span><div class="oferta-tag">2X1</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 862606363015</span><h3>Alien Puff Pink XL Tips</h3></div><div><span class="precio-original">Precio: Q15</span><div class="oferta-tag">2X1</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 6927453140067</span><h3>Tin Box Lady Hornet 110MM</h3></div><div><span class="precio-original">Precio: Q25</span><div class="oferta-tag">PAGA 2 LLEVA 3</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 692745314009</span><h3>Tin Box Hall of Weed 95MM</h3></div><div><span class="precio-original">Precio: Q20</span><div class="oferta-tag">PAGA 2 LLEVAS</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: 6957843250038</span><h3>Tin Box Baked Bunny 110MM</h3></div><div><span class="precio-original">Precio: Q25</span><div class="oferta-tag">PAGA 2 LLEVA 3</div></div></div>
+
+            <div class="item-menu"><div><span class="codigo">Cod: WG-06</span><h3>Mini Bong Pro 23CM Tricolor</h3></div><div><span class="precio-original">Precio: Q375</span><div class="oferta-tag">OFERTA Q300 + ACCESORIOS</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: WG-08</span><h3>Bong Telescopio 200M</h3></div><div><span class="precio-original">Precio: Q375</span><div class="oferta-tag">OFERTA Q300 + ACCESORIOS</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: WG-09</span><h3>Bong Pro Gallo 28CM</h3></div><div><span class="precio-original">Precio: Q425</span><div class="oferta-tag">OFERTA Q350 + ACCESORIOS</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: BAC-03</span><h3>Bong Acrílico Grinder 15CM</h3></div><div><span class="precio-original">Precio: Q48</span><div class="oferta-tag">OFERTA Q35 + 2 BLUNTS</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: BAC-08</span><h3>Bong Acrílico 26CM Tricolor</h3></div><div><span class="precio-original">Precio: Q65</span><div class="oferta-tag">OFERTA Q50 + 2 BLUNTS</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: BAC-12</span><h3>Bong Acrílico 32CM Líneas</h3></div><div><span class="precio-original">Precio: Q100</span><div class="oferta-tag">OFERTA Q75 + 2 BLUNTS</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: Y120</span><h3>Pyrex Fipa Grande</h3></div><div><span class="precio-original">Precio: Q125</span><div class="oferta-tag">OFERTA Q100 + ACCESORIOS</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: GSA-03</span><h3>Bong Vidrio Calabaza 22CM</h3></div><div><span class="precio-original">Precio: Q500</span><div class="oferta-tag">Q475 + HEMP WICK Y MÁS</div></div></div>
+
+            <div class="item-menu"><div><span class="codigo">Cod: SYH-57</span><h3>Hookah Serpiente 42 CM</h3></div><div><span class="precio-original">Precio: Q950</span><div class="oferta-tag">OFERTA Q700 + TABACO</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: SYH-58</span><h3>Hookah Águila 32 CM</h3></div><div><span class="precio-original">Precio: Q950</span><div class="oferta-tag">OFERTA Q700 + TABACO</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: SM-518-2</span><h3>Hookah Luz 2</h3></div><div><span class="precio-original">Precio: Q375</span><div class="oferta-tag">OFERTA Q300 + ACCESORIOS</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: SM-553-1</span><h3>Hookah Diamente 1</h3></div><div><span class="precio-original">Precio: Q68</span><div class="oferta-tag">OFERTA Q50 + CARBON</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: DAIP</span><h3>Dripzebra Vaporizador</h3></div><div><span class="precio-original">Precio: Q950</span><div class="oferta-tag">OFERTA Q500</div></div></div>
+
+            <div class="item-menu"><div><span class="codigo">Cod: 65747894225</span><h3>Bandeja Plástica THS 30x16CM</h3></div><div><span class="precio-original">Precio: Q35</span><div class="oferta-tag">2 POR Q40</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: AC-0588</span><h3>Box Bamboo Medium Sublimada</h3></div><div><span class="precio-original">Precio: Q200</span><div class="oferta-tag">+ BLUNTS HEMP HORNET</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: SC-17</span><h3>Cigarrera Elegant</h3></div><div><span class="precio-original">Precio: Q25</span><div class="oferta-tag">2X1</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: SM-32</span><h3>Ceniceros Diseños Caritas y Bob Marley</h3></div><div><span class="precio-original">Precio: Q25</span><div class="oferta-tag">2 POR Q30</div></div></div>
+            <div class="item-menu"><div><span class="codigo">Cod: S/C</span><h3>Encendedores Torch</h3></div><div><span class="precio-original">Precio: Q30</span><div class="oferta-tag">PAGA 1 LLEVA 2</div></div></div>
+
+        </div>
+
+        <footer>
+            <p>Papos Guate &copy; 2026 | Los mejores precios en accesorios para fumar</p>
+        </footer>
+    </div>
+
+</body>
+</html>
